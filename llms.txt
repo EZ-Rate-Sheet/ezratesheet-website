@@ -10,7 +10,7 @@ The platform is built and operated by Lead Engine Labs (LEL) and founder Mike Wi
 
 Canonical site: https://www.ezratesheet.com
 
-Related: DealYields (https://www.dealyields.com) is a free investment-property analyzer operated by EZ Rate Sheet LLC. It is for investors, wholesalers, and agents. Ready-to-fund reports can connect into the EZRS lender network. It is not a loan offer.
+Related: DealYields (https://www.dealyields.com) is an investment-property analyzer, free to start, operated by EZ Rate Sheet LLC. It is for investors, wholesalers, and agents. Sample report: https://www.dealyields.com/r/aKloNPtoDY. Ready-to-fund reports can connect into the EZRS lender network. It is not a loan offer.
 
 ## Core Features
 
