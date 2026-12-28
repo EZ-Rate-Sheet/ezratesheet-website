@@ -7,7 +7,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.ezratesheet.com/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   <!-- Core pages -->
   <url>
     <loc>https://www.ezratesheet.com/pages/pricing</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -36,7 +36,7 @@
 
   <url>
     <loc>https://www.ezratesheet.com/pages/our-story</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
