@@ -88,12 +88,12 @@
 <body>
   <header class="site-header" id="header">
     <div class="header-inner">
-      <a href="../../index.html" class="logo" aria-label="EZ Rate Sheet home"><img src="/assets/logo-icon-purple-transparent.webp" alt="" width="38" height="38" style="display:block;flex-shrink:0;"><span>EZ Rates</span></a>
+      <a href="/" class="logo" aria-label="EZ Rate Sheet home"><img src="/assets/logo-icon-purple-transparent.webp" alt="" width="38" height="38" style="display:block;flex-shrink:0;"><span>EZ Rates</span></a>
       <nav><ul class="nav-links" id="navLinks" role="list">
-        <li><a href="../../index.html#features">Features</a></li>
-        <li><a href="../pricing.html">Pricing</a></li>
-        <li><a href="../about.html">About</a></li>
-        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/pages/pricing">Pricing</a></li>
+        <li><a href="/pages/about">About</a></li>
+        <li><a href="/pages/blog">Blog</a></li>
       </ul></nav>
       <div class="nav-actions">
         <a href="/app/login" class="btn btn-ghost btn-sm">Login</a>
@@ -104,13 +104,13 @@
   <main id="main">
     <section class="post-hero">
       <div class="post-hero-inner">
-        <a href="../blog.html" class="post-category-tag">Rate Sheet Strategy</a>
+        <a href="/pages/blog" class="post-category-tag">Rate Sheet Strategy</a>
         <h1 class="post-hero-title">Hard Money Rate Sheet vs Spreadsheet: Why Private Lenders Outgrow Excel</h1>
         <p class="post-hero-deck">Why private lenders outgrow Excel for Fix &amp; Flip, bridge, and DSCR pricing — and what a real rate sheet engine actually replaces.</p>
         <div class="post-byline">
           <div class="post-author-avatar" aria-hidden="true">MW</div>
           <div>
-            <div><a href="../about.html">Mike Williams</a></div>
+            <div><a href="/pages/about">Mike Williams</a></div>
             <div style="font-size:0.75rem;color:var(--color-text-faint);">Founder, EZ Rate Sheet · <time datetime="2026-09-01">September 1, 2026</time></div>
           </div>
         </div>
@@ -118,7 +118,7 @@
     </section>
     <article class="post-article">
         <p>Most private lending shops still price Fix &amp; Flip, bridge, and DSCR deals in Excel. It works — until two loan officers quote different rates on the same file, a state overlay is missed, or the “master” sheet is three versions behind.</p>
-        <p>This is not an argument that spreadsheets are stupid. It is an argument that a <em>rate sheet</em> is a product: encoded loan logic, a branded term sheet, and a workflow so the quote and the file stay in the same place. Excel is a calculator. The gap shows up as margin leakage and as hours you do not invoice. See <a href="why-private-lenders-leak-margin.html">why private lenders leak margin</a>.</p>
+        <p>This is not an argument that spreadsheets are stupid. It is an argument that a <em>rate sheet</em> is a product: encoded loan logic, a branded term sheet, and a workflow so the quote and the file stay in the same place. Excel is a calculator. The gap shows up as margin leakage and as hours you do not invoice. See <a href="/pages/blog/why-private-lenders-leak-margin">why private lenders leak margin</a>.</p>
         <h2 id="what-excel-gets-right">What Excel still gets right</h2>
         <p>Spreadsheets are fast to stand up. A principal can model a one-off structure in twenty minutes. There is no vendor, no implementation call, and no seat license. For a shop doing a handful of deals a month with one person who “owns the sheet,” that can be enough.</p>
         <p>The problem is not the first version. It is the tenth. Cells get overwritten. Named ranges rot. The construction product is a copy of the bridge product with three undocumented exceptions. Nobody wants to be the person who breaks the macros.</p>
@@ -132,8 +132,8 @@
         <p>That last item is the expensive one. A 12–15 bps variance across the book is not a rounding error. It is a process failure. A rate sheet engine exists to make the quote repeatable.</p>
         <blockquote><p>If the only person who trusts the spreadsheet is the person who built it, you do not have a rate sheet. You have a private notebook.</p></blockquote>
         <h2 id="what-replaces-it">What a rate sheet engine actually replaces</h2>
-        <p><a href="../../index.html">EZ Rate Sheet</a> is the rate sheet layer: custom loan products (Fix &amp; Flip, Bridge, Ground-Up Construction, DSCR), LTV/ARV bands, rate adjustments, fees, state rules, branded term sheets, and deal review. It is not a generic CRM with a lending label. CRM is optional via RiseHub — see <a href="what-private-lender-rate-sheet-software-does.html">what rate sheet software should actually do</a>.</p>
-        <p>Canonical pricing from the <a href="../pricing.html">live pricing page</a>: EZRS Only is $89/mo (5 users, 10 deals/month, 5-day trial, no setup fee). Combined EZRS + RiseHub plans start at Lender Essentials $138/mo (setup from $1,750), then Growth Engine $228/mo and Full Stack $348/mo. Do not use retired Starter / Team / Pro names.</p>
+        <p><a href="/">EZ Rate Sheet</a> is the rate sheet layer: custom loan products (Fix &amp; Flip, Bridge, Ground-Up Construction, DSCR), LTV/ARV bands, rate adjustments, fees, state rules, branded term sheets, and deal review. It is not a generic CRM with a lending label. CRM is optional via RiseHub — see <a href="/pages/blog/what-private-lender-rate-sheet-software-does">what rate sheet software should actually do</a>.</p>
+        <p>Canonical pricing from the <a href="/pages/pricing">live pricing page</a>: EZRS Only is $89/mo (5 users, 10 deals/month, 5-day trial, no setup fee). Combined EZRS + RiseHub plans start at Lender Essentials $138/mo (setup from $1,750), then Growth Engine $228/mo and Full Stack $348/mo. Do not use retired Starter / Team / Pro names.</p>
         <p>Published product claims on the marketing site include 15 hours per week saved on average, setup in under five minutes for EZRS Only, and 100+ partner lenders on the Lending Network. Run the trial against your products before you treat any of those as your number.</p>
         <h2 id="when-to-leave-excel">When to leave Excel</h2>
         <p>Leave the spreadsheet when any of these are true:</p>
@@ -143,43 +143,43 @@
           <li>Brokers are waiting on a term sheet while someone “updates the file”</li>
           <li>You cannot reconstruct why last month’s loan was priced the way it was</li>
         </ul>
-        <p>If you are still one principal and a handful of files, Excel can wait. The day the sheet becomes tribal knowledge, you are paying the <a href="private-lender-tech-tax.html">tech tax</a> without even buying software.</p>
+        <p>If you are still one principal and a handful of files, Excel can wait. The day the sheet becomes tribal knowledge, you are paying the <a href="/pages/blog/private-lender-tech-tax">tech tax</a> without even buying software.</p>
         <div class="article-cta">
           <h3>Price a deal without opening Excel</h3>
           <p>EZRS Only is $89/mo, 5-day trial, no credit card. Compare plans on the pricing page.</p>
           <a href="/app/register" class="btn btn-primary">Start Free Trial</a>
-          <a href="../pricing.html" class="btn btn-secondary" style="margin-left:0.5rem;">See Plans &amp; Pricing</a>
+          <a href="/pages/pricing" class="btn btn-secondary" style="margin-left:0.5rem;">See Plans &amp; Pricing</a>
         </div>
     </article>
     <div class="author-bio">
       <div class="post-author-avatar" aria-hidden="true">MW</div>
       <div>
-        <h3><a href="../about.html">Mike Williams</a></h3>
+        <h3><a href="/pages/about">Mike Williams</a></h3>
         <p style="color:var(--color-text-muted);font-size:0.9375rem;line-height:1.65;">Founder of EZ Rate Sheet and Lead Engine Labs, and an operating private lender at HIS Capital Group. EZRS runs on RiseHub, the platform Lead Engine Labs has deployed for 400+ financial services teams.</p>
       </div>
     </div>
     <section>
       <div class="container" style="text-align:center;margin-bottom:1.5rem;"><div class="section-label">Keep Reading</div><h2 class="section-title" style="font-size:1.5rem;">Related Posts</h2></div>
       <div class="related-grid">
-        <a href="what-private-lender-rate-sheet-software-does.html" class="related-card"><div class="related-cat">Product</div><div class="related-title">What Private Lender Rate Sheet Software Should Actually Do</div></a>
-        <a href="why-private-lenders-leak-margin.html" class="related-card"><div class="related-cat">Rate Sheet Strategy</div><div class="related-title">Why Most Private Lenders Leak Margin</div></a>
-        <a href="private-lender-tech-tax.html" class="related-card"><div class="related-cat">Tech &amp; Operations</div><div class="related-title">The Private Lender's Hidden Tech Tax</div></a>
+        <a href="/pages/blog/what-private-lender-rate-sheet-software-does" class="related-card"><div class="related-cat">Product</div><div class="related-title">What Private Lender Rate Sheet Software Should Actually Do</div></a>
+        <a href="/pages/blog/why-private-lenders-leak-margin" class="related-card"><div class="related-cat">Rate Sheet Strategy</div><div class="related-title">Why Most Private Lenders Leak Margin</div></a>
+        <a href="/pages/blog/private-lender-tech-tax" class="related-card"><div class="related-cat">Tech &amp; Operations</div><div class="related-title">The Private Lender's Hidden Tech Tax</div></a>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="../../index.html" class="logo footer-logo-full" aria-label="EZ Rate Sheet home"><img src="/assets/logo-full-purple-transparent.webp" alt="EZ Rates" style="height:80px;width:auto;display:block;"></a>
+        <a href="/" class="logo footer-logo-full" aria-label="EZ Rate Sheet home"><img src="/assets/logo-full-purple-transparent.webp" alt="EZ Rates" style="height:80px;width:auto;display:block;"></a>
         <p>The only combined rate sheet, CRM, and marketing automation platform built specifically for private and hard money lenders.</p>
       </div>
-      <div class="footer-col"><h4>Product</h4><ul role="list"><li><a href="../../index.html#features">Features</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="/app/register">Start Free Trial</a></li></ul></div>
-      <div class="footer-col"><h4>Company</h4><ul role="list"><li><a href="../about.html">About Us</a></li><li><a href="https://www.dealyields.com/" target="_blank" rel="noopener noreferrer">DealYields</a></li><li><a href="../our-story.html">Our Story</a></li><li><a href="../blog.html">Blog</a></li></ul></div>
-      <div class="footer-col"><h4>Support</h4><ul role="list"><li><a href="mailto:sales@ezratesheet.com">Help Center</a></li><li><a href="../security.html">Security</a></li><li><a href="/app/login">Login</a></li></ul></div>
+      <div class="footer-col"><h4>Product</h4><ul role="list"><li><a href="/#features">Features</a></li><li><a href="/pages/pricing">Pricing</a></li><li><a href="/app/register">Start Free Trial</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul role="list"><li><a href="/pages/about">About Us</a></li><li><a href="https://www.dealyields.com/" target="_blank" rel="noopener noreferrer">DealYields</a></li><li><a href="/pages/our-story">Our Story</a></li><li><a href="/pages/blog">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul role="list"><li><a href="mailto:sales@ezratesheet.com">Help Center</a></li><li><a href="/pages/security">Security</a></li><li><a href="/app/login">Login</a></li></ul></div>
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 EZ Rate Sheet LLC</p>
-      <div class="footer-legal"><a href="../privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="../terms.html">Terms of Service</a></div>
+      <div class="footer-legal"><a href="/pages/privacy">Privacy Policy</a><span aria-hidden="true">·</span><a href="/pages/terms">Terms of Service</a></div>
     </div>
   </footer>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a6cf7c2f84104f943419707"></script>

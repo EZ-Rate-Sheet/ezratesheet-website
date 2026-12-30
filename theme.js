@@ -36,7 +36,7 @@
         var url = new URL(href, window.location.href);
         url.searchParams.set('theme', theme);
         // Preserve relative path style
-        if (href.startsWith('./') || href.startsWith('../') || href.startsWith('pages/') || href === 'index.html') {
+        if (href.startsWith('./') || href.startsWith('../') || href.startsWith('pages/') || href.startsWith('/') || href === 'index.html') {
           a.setAttribute('href', href.split('?')[0].split('#')[0] + '?' + url.searchParams.toString() + (url.hash || ''));
         } else {
           a.setAttribute('href', url.pathname + '?' + url.searchParams.toString() + (url.hash || ''));
